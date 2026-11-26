@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 540" font-family="'Noto Sans','Segoe UI',Helvetica,Arial,sans-serif" role="img" aria-label="Telegram Kaya: a Telegram call goes through the bridge to a realtime voice model, which hands tasks to Chitragupta">
+  <rect x="1" y="1" width="1198" height="538" rx="14" fill="#fff" stroke="#d9dde5"/>
+  <g stroke="#6b7280" stroke-width="2" fill="none">
+    <path d="M314 80V120M314 180V220M314 320V340M314 400V420"/>
+  </g>
+  <g fill="#f2f3f5" stroke="#64748b" stroke-width="2">
+    <rect x="24" y="24" width="580" height="56" rx="12"/>
+    <rect x="24" y="120" width="580" height="60" rx="12"/>
+    <rect x="24" y="420" width="580" height="56" rx="12"/>
+  </g>
+  <rect x="24" y="220" width="580" height="100" rx="14" fill="#e8edfc" stroke="#2563eb" stroke-width="2"/>
+  <rect x="84" y="340" width="460" height="60" rx="12" fill="#eaf4f2" stroke="#0d9488" stroke-width="2"/>
+  <g fill="#111827" text-anchor="middle">
+    <text x="314" y="59" font-size="21" font-weight="700">Telegram private call (in or out)</text>
+    <text x="314" y="157" font-size="21">bridge.py · audio, video, caller rules</text>
+    <text x="314" y="258" font-size="27" font-weight="700">Kaya: realtime voice model</text>
+    <text x="314" y="286" font-size="18">gpt-realtime-2.1</text>
+    <text x="314" y="308" font-size="15">Listens, answers, and decides what to hand off</text>
+    <text x="314" y="377" font-size="21" font-weight="700">Chitragupta: Claude Code agent</text>
+    <text x="314" y="455" font-size="19">Web · code · files · Chrome · caller memory</text>
+  </g>
+  <rect x="660" y="24" width="516" height="452" rx="14" fill="#fff" stroke="#64748b" stroke-width="2"/>
+  <path d="M660 72H1176" stroke="#d9dde5" stroke-width="2"/>
+  <text x="682" y="55" font-size="20" font-weight="700" fill="#111827">On a call</text>
+  <rect x="682" y="90" width="472" height="62" rx="12" fill="#f2f3f5"/>
+  <text font-size="15" fill="#111827"><tspan x="698" y="116">"Find today's top AI news and send me</tspan><tspan x="698" y="138">a short summary."</tspan></text>
+  <text x="682" y="180" font-size="15" font-weight="700" fill="#111827">Kaya: "Let me consult Chitragupta."</text>
+  <g fill="#eaf4f2" stroke="#0d9488" stroke-width="1.5">
+    <rect x="682" y="194" width="130" height="28" rx="14"/>
+  </g>
+  <text x="747" y="213" font-size="13" font-weight="700" fill="#0f766e" text-anchor="middle">hermes_send</text>
+  <rect x="682" y="240" width="472" height="44" rx="12" fill="#f2f3f5"/>
+  <text x="698" y="267" font-size="15" fill="#111827">"How far along is it?"</text>
+  <g fill="#eaf4f2" stroke="#0d9488" stroke-width="1.5">
+    <rect x="682" y="298" width="130" height="28" rx="14"/>
+    <rect x="822" y="298" width="130" height="28" rx="14"/>
+  </g>
+  <g font-size="13" font-weight="700" fill="#0f766e" text-anchor="middle">
+    <text x="747" y="317">task_status</text>
+    <text x="887" y="317">task_cancel</text>
+  </g>
+  <circle cx="694" cy="358" r="11" fill="#0d9488"/>
+  <path d="M688 358l4 4 8-8" stroke="#fff" stroke-width="2.5" fill="none"/>
+  <text x="714" y="363" font-size="15" font-weight="700" fill="#111827">Chitragupta speaks the result</text>
+  <text font-size="15" fill="#374151"><tspan x="682" y="394">If you hang up first, the result comes as a message.</tspan><tspan x="682" y="418">Tasks keep running after you hang up.</tspan></text>
+  <text x="600" y="515" font-size="15" fill="#6b7280" text-anchor="middle">Talk on the call while the longer work runs in the background.</text>
+</svg>

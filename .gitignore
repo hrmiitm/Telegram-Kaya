@@ -1,0 +1,84 @@
+# secrets / sessions
+.env
+.env.*
+!.env.example
+*.session
+*.session-journal
+*.session.*
+.obsidian_viewer_password
+
+# runtime / heavy
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.mypy_cache/
+.ruff_cache/
+.pytest_cache/
+
+# call archives (local only; re-recordable)
+recordings/
+peer_*.mp3
+recording_*.wav
+*.log
+greeting.mp3
+
+# large ML weights (optional local path; not used for OpenAI)
+pretrained_models/
+*.onnx
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.gguf
+
+# misc
+.DS_Store
+node_modules/
+.wrangler/
+telegram-login-qr.png
+*.bak-*
+AGENTS.md.bak-*
+
+# secrets and credentials (extra safety)
+*.env
+*.pem
+*.key
+*.p12
+*credentials*.json
+*secret*.json
+.netrc
+.claude/
+.mcp.json
+CLAUDE.local.md
+
+# call data: audio, video, images, transcripts, databases
+*.wav
+*.mp3
+*.ogg
+*.opus
+*.oga
+*.m4a
+*.flac
+*.pcm
+*.mp4
+*.webm
+*.jpg
+*.jpeg
+*.png
+*.pdf
+*.jsonl
+*.db
+*.sqlite
+*.sqlite3
+chitragupta/
+downloads/
+snapshots/
+
+# local notes, backups, logs
+/live
+*.bak
+*.tar.gz
+*.zip
+nohup.out
